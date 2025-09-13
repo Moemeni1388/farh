@@ -1,0 +1,47 @@
+/* ===== فونت و پایه ===== */
+@import url('https://cdn.jsdelivr.net/gh/rastikerdar/shabnam-font@v6.0.1/dist/font-face.css');
+
+body {
+    font-family: 'Shabnam', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f0f2f5;
+    line-height: 1.6;
+}
+
+/* ===== ناوبری ===== */
+nav {
+    background-color: #4e74cb;
+    border-radius: 20px;
+    padding: 20px 10px 30px 10px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    font-size: 22px;
+    padding: 8px 12px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #98FB98;
+    transform: scale(1.05);
+}
+
+/* ===== اسکرول متن ===== */
+marquee {
+    color: #000;
+    background-color: #FFA500;
+    border-radius: 20px;
+    padding: 5px 10px;
+    margin-top: -5px;
+    font-weight: bold;
+}
+p {
+    max-width: 1000px;
+}

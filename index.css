@@ -1,0 +1,134 @@
+/* ===== فونت و پایه ===== */
+@import url('https://cdn.jsdelivr.net/gh/rastikerdar/shabnam-font@v6.0.1/dist/font-face.css');
+
+body {
+    font-family: 'Shabnam', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f0f2f5;
+    line-height: 1.6;
+}
+
+/* ===== ناوبری ===== */
+nav {
+    background-color: #4e74cb;
+    border-radius: 20px;
+    padding: 20px 10px 30px 10px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    font-size: 22px;
+    padding: 8px 12px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #98FB98;
+    transform: scale(1.05);
+}
+
+/* ===== اسکرول متن ===== */
+marquee {
+    color: #000;
+    background-color: #FFA500;
+    border-radius: 20px;
+    padding: 5px 10px;
+    margin-top: -5px;
+    font-weight: bold;
+}
+
+/* ===== باکس‌ها ===== */
+.box1, .box3, .box4, .box5, .box6, .box, .box2, .bouymobilebox, .nokte {
+    margin-top: 12px;
+    border-radius: 20px;
+    padding: 10px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    animation: fadeIn 1.5s ease-in-out forwards;
+}
+
+/* رنگ و سبک باکس‌ها */
+.box1 { background-color: #98FB98; }
+.box3 { background-color: #FCF3E1; }
+.box4 { background-color: #CBE354; }
+.box5 { background-color: #C76B4C; }
+.box6 { background-color: #E1B9B1; }
+.box { background-color: aquamarine; border-bottom-right-radius: 40px; border-bottom-left-radius: 40px; }
+.nokte { background-color: aquamarine; }
+.bouymobilebox { background-color: #4d75d3; color: white; }
+
+/* ===== لیست‌ها ===== */
+.bouymobilebox li {
+    margin-top: 8px;
+    font-size: 17px;
+}
+.box2 ol, .nokte ol {
+    padding: 10px;
+    background-color: #98FB98;
+    border-radius: 20px;
+    color: black;
+}
+
+/* ===== پاراگراف‌ها ===== */
+p {
+    font-size: 18px;
+    max-width: 1600px;
+}
+
+/* ===== هاور باکس‌ها ===== */
+.box1:hover, .box3:hover, .box4:hover, .box5:hover, .box6:hover {
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    transform: translateY(-5px);
+    transition: 0.3s;
+}
+
+/* ===== انیمیشن ===== */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+/* ===== ریسپانسیو ===== */
+@media (max-width: 1200px) {
+    nav a { font-size: 20px; padding: 6px 10px; }
+    p { font-size: 16px; max-width: 95%; padding: 0 10px; }
+}
+
+@media (max-width: 768px) {
+    nav { flex-direction: column; gap: 10px; padding: 15px; }
+    nav a { font-size: 18px; }
+    p { font-size: 14px; max-width: 90%; padding: 0 10px; line-height: 1.5; }
+    .box1, .box3, .box4, .box5, .box6, .box, .bouymobilebox, .nokte { padding: 8px; }
+    marquee { font-size: 14px; }
+}
+
+@media (max-width: 480px) {
+    nav a { font-size: 16px; padding: 5px 8px; }
+    marquee { font-size: 12px; }
+    p { font-size: 13px; }
+}
+    footer a:hover {
+        color: #98FB98;
+        transform: scale(1.05);
+    }
+    .icon-hover:hover {
+        color: #98FB98;
+        transform: scale(1.2);
+    }
+    @media (max-width:768px){
+        footer div {
+            flex: 100%;
+            text-align:center;
+        }
+        footer div p {
+            margin:5px 0;
+        }
+        footer div h3 {
+            font-size:20px;
+        }
+    }

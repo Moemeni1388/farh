@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>معرفی محصولات</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+  @import url('https://cdn.jsdelivr.net/gh/rastikerdar/shabnam-font@v6.0.1/dist/font-face.css');
+  body {
+    font-family: 'Shabnam', sans-serif;
+    background-color: #f0f2f5;
+    color: #495057;
+    line-height: 1.6;
+    padding: 2rem 1rem;
+    margin: 0;
+  }
+  header {
+    margin: 0;
+  }
+  header img {
+    border-bottom-right-radius: 40px;
+    border-bottom-left-radius: 20px;
+    width: 100%;
+    height: auto;
+    display: block;
+    margin: 5px 5px 0 0;
+  }
+  nav {
+    background-color: #4e74cb;
+    border-radius: 20px;
+    padding: 20px 10px 30px 10px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 2rem;
+  }
+  nav a {
+    text-decoration: none;
+    color: white;
+    font-size: 22px;
+    padding: 8px 12px;
+    transition: 0.3s;
+  }
+  nav a:hover {
+    color: #98FB98;
+    transform: scale(1.05);
+  }
+  .product-grid {
+    display: grid;
+    gap: 2rem;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    justify-content: center;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  .product-card {
+    background: #ffffff;
+    border-radius: 1.5rem;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+    text-align: center;
+    padding: 1.5rem;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  .product-card:hover {
+    transform: translateY(-8px) scale(1.02);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.12);
+  }
+  .product-card img {
+    max-height: 200px;
+    height: auto;
+    display: block;
+    margin: 0 auto 1rem;
+    filter: drop-shadow(0 8px 8px rgba(0,0,0,0.1));
+    transition: transform 0.4s ease;
+  }
+  .product-card:hover img {
+    transform: scale(1.05) rotate(5deg);
+  }
+  h2 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #0d47a1;
+    margin-bottom: 0.5rem;
+  }
+  .description {
+    font-size: 0.95rem;
+    color: #607d8b;
+    margin-bottom: 1rem;
+  }
+  .spec-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    text-align: right;
+  }
+  .spec-list li {
+    background-color: #e3f2fd;
+    border-radius: 0.75rem;
+    padding: 0.75rem 1rem;
+    margin-bottom: 0.75rem;
+    font-size: 0.875rem;
+    transition: background-color 0.3s ease;
+  }
+  .spec-list li:hover {
+    background-color: #bbdefb;
+  }
+  .spec-list li span {
+    font-weight: 700;
+    color: #1e88e5;
+    margin-left: 0.5rem;
+  }
+  .btn {
+    display: inline-block;
+    background-color: #2196f3;
+    color: white;
+    padding: 0.75rem 2rem;
+    border-radius: 9999px;
+    font-weight: 700;
+    margin-top: 1rem;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+  }
+  .btn:hover {
+    background-color: #1e88e5;
+    transform: scale(1.05);
+  }
+  marquee {
+    color: #000;
+    background-color: #FFA500;
+    border-radius: 20px;
+    padding: 5px 10px;
+    margin-top: -5px;
+    font-weight: bold;
+  }
+</style>
+</head>
+<body>
+<header>
+  <img src="" alt="موبایل فرهنگیان - فروشگاه موبایل اقساطی">
+</header>
+<nav>
+  <a href="index.html">صفحه اصلی</a>
+  <a href="cal.html">محاسبه اقساط</a>
+  <a href="XIAOMI.HTML">شیائومی</a>
+  <a href="#">سامسونگ</a>
+  <a href="#">گوشی ها</a>
+  <a href="#">درباره ما</a>
+</nav>
+
+<div class="product-grid">
+
+  <!-- Card for Note 14 -->
+  <div class="product-card">
+    <h2>Note 14</h2>
+    <img src="Note14.jpg" alt="Note 14 Phone">
+    <p class="description">
+      Note 14 ترکیبی از طراحی جذاب و سخت‌افزار قدرتمند است.
+    </p>
+    <ul class="spec-list">
+      <li><span>نمایشگر:</span> ۶.۷ اینچی AMOLED</li>
+      <li><span>پردازنده:</span> ۸ هسته‌ای</li>
+      <li><span>رم:</span> ۸ گیگابایت</li>
+      <li><span>دوربین:</span> ۱۰۸ مگاپیکسل</li>
+      <li><span>باتری:</span> ۵۰۰۰ میلی‌آمپر ساعت</li>
+    </ul>
+    <a href="#" class="btn">مشاهده جزئیات</a>
+  </div>
+
+  <!-- Card for A16 -->
+  <div class="product-card">
+    <h2>A16</h2>
+    <img src="Untitled.jpg" alt="A16 Phone">
+    <p class="description">
+      A16 با طراحی مدرن و عملکرد پایدار، یک انتخاب مقرون به صرفه است.
+    </p>
+    <ul class="spec-list">
+      <li><span>نمایشگر:</span> ۶.۵ اینچی HD+</li>
+      <li><span>پردازنده:</span> ۴ هسته‌ای</li>
+      <li><span>رم:</span> ۴ تا ۶ گیگابایت</li>
+      <li><span>دوربین:</span> ۵۰ مگاپیکسل</li>
+      <li><span>باتری:</span> ۴۵۰۰ میلی‌آمپر ساعت</li>
+    </ul>
+    <a href="#" class="btn">مشاهده جزئیات</a>
+  </div>
+  <!-- Card for S24ultra -->
+  <div class="product-card">
+    <h2>S24ultra</h2>
+    <img src="s24ultra.jpg" alt="A16 Phone">
+    <p class="description">
+      S24ultra با طراحی مدرن و عملکرد پایدار، یک انتخاب مقرون به صرفه است.
+    </p>
+    <ul class="spec-list">
+      <li><span>نمایشگر:</span> ۶.۵ اینچی HD+</li>
+      <li><span>پردازنده:</span> ۴ هسته‌ای</li>
+      <li><span>رم:</span> ۴ تا ۶ گیگابایت</li>
+      <li><span>دوربین:</span> ۵۰ مگاپیکسل</li>
+      <li><span>باتری:</span> ۴۵۰۰ میلی‌آمپر ساعت</li>
+    </ul>
+    <a href="#" class="btn">مشاهده جزئیات</a>
+  </div>
+</div>
+
+</body>
+</html>
